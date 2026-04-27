@@ -1,0 +1,68 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "cmake",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "4.1.4-1",
+        "old": "4.1.4-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "cmake",
+        "old": "cmake"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "4.1.4",
+        "old": "4.1.4"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 6,
+      "old_total": 6,
+      "removed": [],
+      "unchanged": [
+        "cmake-4.1.4.tar.gz",
+        "cmake.attr",
+        "cmake.prov",
+        "cmake.req",
+        "macros.cmake",
+        "macros.vpath"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "602959107d4b840f534ed78ce79eebb6f39828791efcb85d6488c37a27c01762",
+      "exists_in_core": true,
+      "new_sha256": "602959107d4b840f534ed78ce79eebb6f39828791efcb85d6488c37a27c01762",
+      "old_lock_sha256": "602959107d4b840f534ed78ce79eebb6f39828791efcb85d6488c37a27c01762"
+    },
+    "spec_file": "cmake.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "cmake",
+  "run_id": "20260427T175349Z"
+}

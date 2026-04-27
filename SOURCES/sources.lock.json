@@ -1,0 +1,102 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 6,
+    "total": 6
+  },
+  "items": [
+    {
+      "dst_name": "cmake-4.1.4.tar.gz",
+      "gost12": "d13dc8d4f7ce701caa676b0e7936e3d8eb3ea3ceccd0b472773d05871dc00822",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "cmake-4.1.4.tar.gz",
+      "remote_url": "https://cmake.org/files/v4.1/cmake-4.1.4.tar.gz",
+      "sha256": "a728a8ae5846aecbe3f4fea1405d809a6455ac7d1ed1f80c1fcf82f48d071ee1",
+      "size": 12051840,
+      "token": "https://cmake.org/files/v4.1/cmake-4.1.4.tar.gz",
+      "wanted": "cmake-4.1.4.tar.gz"
+    },
+    {
+      "dst_name": "macros.cmake",
+      "gost12": "f45ce2f80795baeb60e615d06ec77d17cbe730d083a9a00adb3872a5eced9a25",
+      "index": 1,
+      "kind": "Source",
+      "pool_path": "macros.cmake",
+      "remote_url": null,
+      "sha256": "973696f692831782000ddb9ae2e2641b0100a67d16eabc2b16231ee3340f314e",
+      "size": 3678,
+      "token": "macros.cmake",
+      "wanted": "macros.cmake"
+    },
+    {
+      "dst_name": "cmake.attr",
+      "gost12": "52209e384447c56a11a626e6e1e33b792c4d1a671082346c2c063e29641fb4f0",
+      "index": 3,
+      "kind": "Source",
+      "pool_path": "cmake.attr",
+      "remote_url": null,
+      "sha256": "8bb786f07de9a3e07a57a9564316ac9c782d8f3ecef0e840485d8ff9c3db43e2",
+      "size": 259,
+      "token": "cmake.attr",
+      "wanted": "cmake.attr"
+    },
+    {
+      "dst_name": "cmake.prov",
+      "gost12": "5ea989bd2e7d1fabe4239abc661221cb3ba3fb838eea5f7476606e6ed3576275",
+      "index": 4,
+      "kind": "Source",
+      "pool_path": "cmake.prov",
+      "remote_url": null,
+      "sha256": "bf36a195b90af471a5a44367f0e0e8ae64a16e49676791e25b2c7732fbd30611",
+      "size": 6532,
+      "token": "cmake.prov",
+      "wanted": "cmake.prov"
+    },
+    {
+      "dst_name": "cmake.req",
+      "gost12": "766c755b5ed81bbc8307d4f796c558782a273294a6bad64de655df68623083f8",
+      "index": 5,
+      "kind": "Source",
+      "pool_path": "cmake.req",
+      "remote_url": null,
+      "sha256": "2490b764c0c128623d7e317f7c8c932bb57aba8bbbb78943c84a1bcec841f240",
+      "size": 4975,
+      "token": "cmake.req",
+      "wanted": "cmake.req"
+    },
+    {
+      "dst_name": "macros.vpath",
+      "gost12": "2f266e1713d127c1cff0ae631cab35407ec517ccc490a4fcc0dfa094d4cc95f3",
+      "index": 6,
+      "kind": "Source",
+      "pool_path": "macros.vpath",
+      "remote_url": null,
+      "sha256": "ac60bfb18a68e6ed725213558a4f20272817bfcfbc1f736aa1c0d0c09e00e416",
+      "size": 853,
+      "token": "macros.vpath",
+      "wanted": "macros.vpath"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "cmake",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "4.1.4-1",
+    "name": "cmake",
+    "release": "1",
+    "version": "4.1.4"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "cmake.spec",
+    "gost12": "303a410b1f7cb1e02ec8f39a09c2193e3f0ca20b6975e5a6af25eee9bd9122b9",
+    "preprocessed_sha256": "f26344cc142563e1a1de7c34b1aca31c15b896e5d7065b93e9a517362395442b",
+    "sha256": "602959107d4b840f534ed78ce79eebb6f39828791efcb85d6488c37a27c01762"
+  }
+}

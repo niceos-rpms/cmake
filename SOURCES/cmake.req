@@ -1,0 +1,102 @@
+#!/usr/bin/env python3
+# -*- coding:utf-8 -*-
+#
+# Copyright (c) 2025 ООО "НАЙС СОФТ ГРУПП" (ИНН 5024245440)
+# Email: niceos@ncsgp.ru
+# Лицензия: ООО "НАЙС СОФТ ГРУПП" — все права защищены
+
+import sys
+import re
+import subprocess
+import os.path
+
+class CMakeParser:
+    """
+    Класс для разбора конфигурационных файлов CMake из потока sys.stdin.
+    Используется для определения наличия модулей CMake в контексте RPM-пакетов.
+    Игнорирует файлы из директории /usr/lib32/cmake, так как они относятся к 32-битным библиотекам.
+    Выводит только "cmake-filesystem" при наличии подходящего модуля.
+    """
+    def __init__(self):
+        """
+        Инициализация парсера. Читает пути из sys.stdin и проверяет наличие модулей CMake.
+        """
+        # Флаг наличия модуля CMake
+        has_module = False
+        # Флаг архитектуры (сохранен для совместимости, но не используется)
+        is_arched = False
+
+        # Получение суффикса архитектуры через команду rpm
+        try:
+            isa_suf = subprocess.check_output(
+                ["/usr/bin/rpm", "-E", "%{?_isa}"], universal_newlines=True
+            ).strip()
+        except subprocess.CalledProcessError:
+            isa_suf = ""
+
+        # Чтение путей из sys.stdin и удаление завершающих символов новой строки
+        paths = map(lambda x: x.rstrip(), sys.stdin.readlines())
+        
+        for path in paths:
+            # Игнорируем файлы из директории /usr/lib32/cmake
+            if "/usr/lib32/cmake" in path:
+                continue
+                
+            # Парсим путь для получения информации о модуле
+            module_path, cmake_module, lowercase = self.parseCmakeModuleConfig(path)
+            if module_path and cmake_module:
+                has_module = True
+
+        # Выводим "cmake-filesystem" только при наличии подходящего модуля
+        if has_module:
+            print("cmake-filesystem")
+
+    def parseCmakeModuleConfig(self, config_file):
+        """
+        Разбор пути к конфигурационному файлу CMake.
+
+        Args:
+            config_file: Строка с полным путем к файлу из sys.stdin.
+
+        Returns:
+            tuple: (module_path, cmake_module, lowercase)
+                   - module_path: Путь к директории модуля CMake.
+                   - cmake_module: Имя модуля без суффикса.
+                   - lowercase: Булев флаг, указывающий, является ли имя модуля в нижнем регистре.
+                   Если файл не является конфигурационным, возвращается (None, None, False).
+        """
+        # Проверка, является ли путь пустым
+        if not config_file:
+            return (None, None, False)
+
+        # Разделяем путь, чтобы получить последние три компонента
+        # Например, для пути /usr/lib64/cmake/module/Config.cmake:
+        # paths[0] = /usr/lib64, paths[2] = module, paths[3] = Config.cmake
+        try:
+            paths = config_file.rsplit("/", 3)
+            if len(paths) < 3:
+                return (None, None, False)
+        except Exception:
+            return (None, None, False)
+
+        # Формируем путь к директории модуля (например, /usr/lib64/cmake/module)
+        module_path = f"{paths[0]}/cmake/{paths[2]}"
+        cfg_file = paths[3]
+
+        # Проверяем, является ли файл конфигурационным файлом CMake
+        if cfg_file.endswith("Config.cmake"):
+            # Удаляем суффикс Config.cmake
+            return (module_path, cfg_file[:-len("Config.cmake")], False)
+        elif cfg_file.endswith("-config.cmake"):
+            # Удаляем суффикс -config.cmake и устанавливаем флаг lowercase
+            return (module_path, cfg_file[:-len("-config.cmake")], True)
+        else:
+            # Если файл не соответствует шаблону, возвращаем None
+            return (None, None, False)
+
+
+if __name__ == "__main__":
+    """
+    Точка входа в программу. Создает экземпляр CMakeParser и запускает обработку.
+    """
+    CMakeParser()

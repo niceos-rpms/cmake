@@ -1,0 +1,258 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.cmake.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause AND LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "cmake",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "cmake"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.1.4-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "602959107d4b840f534ed78ce79eebb6f39828791efcb85d6488c37a27c01762"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "6be0d7756d821d1893c8b861d3e73602cffa9e1080b328fd334d8a634a8ca51f"
+        }
+      ],
+      "purl": "pkg:rpm/cmake@4.1.4-1",
+      "type": "library",
+      "version": "4.1.4-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a728a8ae5846aecbe3f4fea1405d809a6455ac7d1ed1f80c1fcf82f48d071ee1"
+        }
+      ],
+      "name": "cmake-4.1.4.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cmake.org/files/v4.1/cmake-4.1.4.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "cmake-4.1.4.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "973696f692831782000ddb9ae2e2641b0100a67d16eabc2b16231ee3340f314e"
+        }
+      ],
+      "name": "macros.cmake",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "macros.cmake"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "macros.cmake"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8bb786f07de9a3e07a57a9564316ac9c782d8f3ecef0e840485d8ff9c3db43e2"
+        }
+      ],
+      "name": "cmake.attr",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "3"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "cmake.attr"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "cmake.attr"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bf36a195b90af471a5a44367f0e0e8ae64a16e49676791e25b2c7732fbd30611"
+        }
+      ],
+      "name": "cmake.prov",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "4"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "cmake.prov"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "cmake.prov"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2490b764c0c128623d7e317f7c8c932bb57aba8bbbb78943c84a1bcec841f240"
+        }
+      ],
+      "name": "cmake.req",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "5"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "cmake.req"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "cmake.req"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ac60bfb18a68e6ed725213558a4f20272817bfcfbc1f736aa1c0d0c09e00e416"
+        }
+      ],
+      "name": "macros.vpath",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "6"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "macros.vpath"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "macros.vpath"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.cmake.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause AND LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "cmake",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "cmake"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.1.4-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "602959107d4b840f534ed78ce79eebb6f39828791efcb85d6488c37a27c01762"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "6be0d7756d821d1893c8b861d3e73602cffa9e1080b328fd334d8a634a8ca51f"
+        }
+      ],
+      "purl": "pkg:rpm/cmake@4.1.4-1",
+      "type": "library",
+      "version": "4.1.4-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
